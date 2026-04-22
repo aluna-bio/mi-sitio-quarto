@@ -1,5 +1,5 @@
 ---
-title: " "
+title: "Creación de página "
 format:
   html:
     page-layout: full
@@ -10,20 +10,18 @@ format:
 
   <!-- Foto de perfil -->
   <div class="avatar-wrapper">
-    <img src="foto.jpg" alt="Foto de perfil" />
+    <img src="foto2.png" alt="Foto de perfil" />
   </div>
 
   <!-- Nombre y cargo -->
-  <h1>Tu Nombre Aquí</h1>
+  <h1>Andrea Luna</h1>
   <p class="subtitle">
-    Estudiante de Licenciatura-Maestría-Doctorado · Universidad  Autónoma de Querétaro
+    Estudiante de Licenciatura· Universidad  Autónoma de Querétaro
   </p>
 
   <!-- Bio corta -->
   <p>
-    Bienvenido/a a mi sitio personal. Soy estudiante de [tu área de estudio],
-    con interés en [tema 1], [tema 2] y [tema 3]. Actualmente trabajo en
-    [proyecto o tesis] bajo la supervisión del Dr. [Nombre].
+    Bienvenido/a a mi sitio personal. Soy estudiante de Microbiologia en la UAQ, con interés en el área industrial en el tema de alimentos. También interes por los NMP (nano y microplásticos). Actualmente curso en sexto semestre de la licenciatura.
   </p>
 
   <!-- Botones de acción -->
