@@ -18,10 +18,9 @@ format:
 
   <!-- Proyecto 1 -->
   <div class="card-proyecto">
-    <h3>🔬 Nombre del proyecto principal de investigación</h3>
+    <h3>Proyecto de coexpresión de genes en cáncer de mama</h3>
     <p>
-      Breve descripción del proyecto: qué problema aborda, qué metodología
-      utilizas y cuál es el impacto esperado. Sé conciso pero informativo.
+     Análisis de datos genómicos enfocado a la identificación de patrones de expresión génica que están asocados al desarrollo del cáncer de mama, esto mediante un análisis con una red de coexpresion.
     </p>
     <div>
       <span class="tag">Python</span>
@@ -29,7 +28,7 @@ format:
       <span class="tag">Datos abiertos</span>
     </div>
     <div style="margin-top: 0.75rem; display: flex; gap: 0.5rem; flex-wrap: wrap;">
-      <a href="#" class="btn-minimal" style="font-size: 0.8rem; padding: 0.25rem 0.75rem;">
+      <a href="https://github.com/aluna-bio/proyecto_genomica" class="btn-minimal" style="font-size: 0.8rem; padding: 0.25rem 0.75rem;">
         GitHub
       </a>
       <a href="#" class="btn-minimal btn-accent" style="font-size: 0.8rem; padding: 0.25rem 0.75rem;">
